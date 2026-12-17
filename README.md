@@ -41,10 +41,10 @@ Deployment steps:
 
 # Live Website
 Add your deployed website URL here:
-https://yourusername.github.io
+https://namratha-ms.github.io/Namratha-MS/
 
-## 👩‍💻 Developed By
-Namratha
+# 👩‍💻 Developed By
+Namratha MS
 
 # License
 This project is created for educational and learning purposes.
